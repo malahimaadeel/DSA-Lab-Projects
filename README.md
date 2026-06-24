@@ -20,18 +20,6 @@ Team: Malahima Adeel (02-239232-043), Urooj Khan (02-239232-052)
 - Emergency patients jump to front (priority handling)
 - Cancel appointment by ID, display current queue
 
-## How to Run
-
-Each file is standalone. Compile with g++:
-
-```bash
-g++ ward_bed_management.cpp -o ward_bed
-./ward_bed
-
-g++ patient_queue_management.cpp -o patient_queue
-./patient_queue
-```
-
 ## Concepts Used
 - Singly Linked List
 - Nested Linked List (Ward -> Bed)
