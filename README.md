@@ -5,7 +5,7 @@ Built using core DSA concepts: linked lists, queues, priority insertion.
 
 **Bahria University Karachi Campus**
 Class: BS RIS-6(A) Evening
-Team: Malahima Adeel (02-239232-043), Urooj Khan (02-239232-052)
+Team: Malahima Adeel (02-239232-043)
 
 ## Modules
 
