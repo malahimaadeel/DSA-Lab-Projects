@@ -1,34 +1,8 @@
-# Hospital Management System (DSA OEL Project)
+# DSA Lab Projects
 
-Open Ended Lab project for Data Structures and Algorithms course.
-Built using core DSA concepts: linked lists, queues, priority insertion.
+This repository contains Data Structures & Algorithms lab projects, organized into separate folders.
 
-**Bahria University Karachi Campus**
-Class: BS RIS-6(A) Evening
-Team: Malahima Adeel (02-239232-043)
+- `hospital-management/` — Hospital Management System (patient queue + ward bed management)
+- `volcano-exploration-robot/` — Volcano Exploration Robot
 
-## Modules
-
-### 1. Ward & Bed Management (`ward_bed_management.cpp`)
-- Linked list of Wards, each Ward holds linked list of Beds
-- Add ward, add bed, admit patient, discharge patient, display all wards
-- Tracks equipment per bed and sanitation time
-
-### 2. Patient Appointment & Queue Management (`patient_queue_management.cpp`)
-- Custom queue (linked list based)
-- Normal patients enqueue at rear (FIFO)
-- Emergency patients jump to front (priority handling)
-- Cancel appointment by ID, display current queue
-
-## Concepts Used
-- Singly Linked List
-- Nested Linked List (Ward -> Bed)
-- Queue (FIFO)
-- Priority Insertion (Emergency case)
-- Dynamic Memory Allocation
-
-## Future Scope
-- Merge both modules into single menu-driven system
-- Add billing module
-- Add doctor scheduling module
-- File handling for data persistence
+See each folder's own README for details.
